@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Circular indicator drawn behind the tab icon when the tab is selected.
+    The animation (scale + alpha) is driven by ViewPropertyAnimator in MainActivity.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- White fill at ~22 % opacity — subtle glow on the purple bar -->
+    <solid android:color="#38FFFFFF" />
+    <!-- Thin white ring for extra definition -->
+    <stroke
+        android:width="1.5dp"
+        android:color="#70FFFFFF" />
+</shape>

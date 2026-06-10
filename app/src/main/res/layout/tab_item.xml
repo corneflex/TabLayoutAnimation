@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Custom view for each tab cell.
+    The circle indicator is now a GLOBAL traveling view (see activity_main.xml),
+    so this layout only manages:
+      ① tabIcon  — 24 dp icon, shown when the tab is SELECTED
+      ② tabLabel — text, shown when the tab is UNSELECTED
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp">
+
+    <!-- ① Icon — always VISIBLE; alpha + scale are driven by scroll offset -->
+    <ImageView
+        android:id="@+id/tabIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="center"
+        android:alpha="0"
+        android:scaleX="0.4"
+        android:scaleY="0.4"
+        android:visibility="visible" />
+
+    <!-- ② Label — visible by default (unselected state) -->
+    <TextView
+        android:id="@+id/tabLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/white"
+        android:textSize="13sp" />
+
+</FrameLayout>

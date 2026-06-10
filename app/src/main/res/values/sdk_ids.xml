@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Internal ID resources used by AnimatedTabController as View tag keys.
+    These must NOT be used as android:id in layouts — they are only used
+    with View.setTag(key, value) / View.getTag(key) inside TabViewFactory.
+-->
+<resources>
+    <item name="sdk_tab_icon"  type="id" />
+    <item name="sdk_tab_label" type="id" />
+</resources>
